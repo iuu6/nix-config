@@ -20,6 +20,8 @@
       jetbrains-mono
       source-code-pro
       sarasa-gothic
+      # 中文公文标准字体（GB/T 9704：仿宋_GB2312/楷体_GB2312/方正小标宋/宋体/黑体/Times New Roman）
+      (callPackage ./office-fonts.nix { })
     ];
     # 设置 fontconfig 防止出现乱码
     fontconfig = {
